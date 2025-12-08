@@ -1,4 +1,4 @@
-# Local-LLM-RAG
+# Chroma Embeddings
 
 ## Get Started
 1. Install [uv](https://docs.astral.sh/uv/)
